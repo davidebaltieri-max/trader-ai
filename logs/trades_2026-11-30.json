@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-11-30T07:01:32.933814+00:00",
+    "action": "sell",
+    "pair": "SOL-EUR",
+    "amount_eur": 25.0,
+    "price": 65.955,
+    "reason": "RSI=74.3 IPERCOMPRATO + MACD hist positivo ma massimale - riduco esposizione prima pullback, raccolgo capital per UNI (+3.63% 1h, momentum forte)",
+    "dry_run": false
+  }
+]
