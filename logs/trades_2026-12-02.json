@@ -97,5 +97,14 @@
     "price": 8.2541,
     "reason": "LINK segnale ACQUISTO MEDIO confermato: RSI=57.5 (zona neutra superiore), MACD hist=+0.0054 (crescente, trend rialzista confermato), 1h=-0.31% (temporary weakness, buy dip). Volume elevato (1.16x) con volatilità alta (0.63%) = movimento significativo. DeFi infrastructure layer mostra momentum positivo. Già posizionato ma segnale di accumulo su pullback.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T18:31:14.209776+00:00",
+    "action": "buy",
+    "pair": "ADA-EUR",
+    "amount_eur": 25.0,
+    "price": 0.1345,
+    "reason": "ACQUISTO FORTE: ADA in IPERVENDUTO (RSI=29.9 <30), volume elevato (1.52x), volatilità media (0.49%). Calo del -3.28% in 24h crea opportunità di rimbalzo. Settore Layer1 alternativo con momentum potenziale. Dip-buying tattico in profilo performante.",
+    "dry_run": false
   }
 ]
