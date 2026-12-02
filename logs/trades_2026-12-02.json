@@ -88,5 +88,14 @@
     "price": 0.6164,
     "reason": "DOT mostra segnale ACQUISTO MEDIO: RSI=58.8 (zona neutra superiore, trend building), MACD hist=+0.0003 (positivo, momentum rialzista), 4h=-0.57% (consolidamento). Già posizionato ma segnale di forza su cross-chain layer. Volatilità elevata (0.63%) offre opportunità su profilo performante. Volume basso (0.34x) suggerisce accumulo potenziale.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T18:01:32.624348+00:00",
+    "action": "buy",
+    "pair": "LINK-EUR",
+    "amount_eur": 18.0,
+    "price": 8.2541,
+    "reason": "LINK segnale ACQUISTO MEDIO confermato: RSI=57.5 (zona neutra superiore), MACD hist=+0.0054 (crescente, trend rialzista confermato), 1h=-0.31% (temporary weakness, buy dip). Volume elevato (1.16x) con volatilità alta (0.63%) = movimento significativo. DeFi infrastructure layer mostra momentum positivo. Già posizionato ma segnale di accumulo su pullback.",
+    "dry_run": false
   }
 ]
