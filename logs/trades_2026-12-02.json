@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-02T16:31:12.774559+00:00",
+    "action": "sell",
+    "pair": "BTC-EUR",
+    "amount_eur": 24.42,
+    "price": 54865.545,
+    "reason": "Take profit +4.4% su BTC. Momentum MACD decrescente, RSI neutrale—lockare guadagno e liberare slot",
+    "dry_run": false
+  }
+]
