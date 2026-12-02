@@ -61,5 +61,14 @@
     "price": 0.6161,
     "reason": "DOT mostra MACD hist positivo (+0.0002) con RSI 56.8 rialzista. 1h positivo (+0.57%) unico tra i 24h negativi. Volume +0.57x. Interoperabilità in momentum. Segnale ACQUISTO MEDIO confermato da RSI<60 + MACD hist>0 + 1h>0%.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T17:31:19.424826+00:00",
+    "action": "buy",
+    "pair": "LINK-EUR",
+    "amount_eur": 18.0,
+    "price": 8.2698,
+    "reason": "LINK mostra MACD hist positivo e in aumento (+0.0055, massimo) con RSI 57.5 rialzista. Volume elevato (+1.14x, massimo del portafoglio). Infrastruttura DeFi in phase rialzista. Segnale ACQUISTO MEDIO con volume confirmation.",
+    "dry_run": false
   }
 ]
