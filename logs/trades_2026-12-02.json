@@ -70,5 +70,14 @@
     "price": 8.2698,
     "reason": "LINK mostra MACD hist positivo e in aumento (+0.0055, massimo) con RSI 57.5 rialzista. Volume elevato (+1.14x, massimo del portafoglio). Infrastruttura DeFi in phase rialzista. Segnale ACQUISTO MEDIO con volume confirmation.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T18:01:27.864302+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 25.0,
+    "price": 66.49,
+    "reason": "SOL mostra segnale ACQUISTO MEDIO: RSI=50.2 (zona neutra inferiore), MACD hist=+0.0134 (crescente, momentum rialzista confermato), 4h=+0.33% (trend positivo). Volume moderato (0.58x). SOL è in posizione di forza relativa rispetto a BTC/ETH che mostrano MACD decrescente. Profilo performante: approfitto della divergenza positiva su L1 alternativa con volatilità contenuta (0.41%).",
+    "dry_run": false
   }
 ]
