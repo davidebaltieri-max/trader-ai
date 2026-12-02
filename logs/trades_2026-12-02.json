@@ -16,5 +16,14 @@
     "price": 66.285,
     "reason": "Take profit +6.0% su SOL. Volatilità +0.37%, MACD↓—realizzare rialzo prima della potenziale correzione",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T17:01:27.281435+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 25.0,
+    "price": 66.8,
+    "reason": "ACQUISTO MEDIO-FORTE: SOL mostra RSI=54.4 (zona neutra con spinta rialzista), MACD hist=+0.0328 crescente, 1h=+0.53% (migliore tra i setter), 4h=+0.26% positivo, vol×=+0.65x in aumento. Momentum intraday positivo su timeframe multipli. Layer 1 alternativo con buone prospettive di rotation.",
+    "dry_run": false
   }
 ]
