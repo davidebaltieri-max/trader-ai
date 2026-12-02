@@ -43,5 +43,14 @@
     "price": 0.6138,
     "reason": "ACQUISTO MEDIO: DOT già in portafoglio (0.016 unità), RSI=56.9 (sano), MACD hist=+0.0002 positivo e crescente, 1h=+0.59% (secondo miglior performance), 4h=-0.07% quasi piatto, vol×=+0.52x. Interoperabilità con momentum positivo nei timeframe brevi. Averaging up tattico.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T17:31:16.364521+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 25.0,
+    "price": 66.675,
+    "reason": "SOL mostra MACD hist positivo e crescente (+0.0285) con RSI 52.5 in zona neutra-rialzista. Performance 1h +positiva relativa (-0.27% ma meno negativo rispetto a BTC/ETH). Volume moderato (+0.57x). Momentum rialzista confermato. Operazione forte su layer 1 alternativo ad alto potenziale di rotazione settoriale.",
+    "dry_run": false
   }
 ]
