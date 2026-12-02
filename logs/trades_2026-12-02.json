@@ -25,5 +25,14 @@
     "price": 66.8,
     "reason": "ACQUISTO MEDIO-FORTE: SOL mostra RSI=54.4 (zona neutra con spinta rialzista), MACD hist=+0.0328 crescente, 1h=+0.53% (migliore tra i setter), 4h=+0.26% positivo, vol×=+0.65x in aumento. Momentum intraday positivo su timeframe multipli. Layer 1 alternativo con buone prospettive di rotation.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-02T17:01:29.135799+00:00",
+    "action": "buy",
+    "pair": "LINK-EUR",
+    "amount_eur": 20.0,
+    "price": 8.2559,
+    "reason": "ACQUISTO MEDIO: LINK già in portafoglio (11.05 unità), RSI=57.5 (sano, non ipercomprato), MACD hist=+0.0065 crescente e positivo, 1h=+0.49% + 4h=+0.50% entrambi positivi, vol×=+1.65x (volume forte), volatilità=+0.65%. Infrastruttura DeFi con segnali convergenti. Averaging up su posizione già presente.",
+    "dry_run": false
   }
 ]
