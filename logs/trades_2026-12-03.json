@@ -34,5 +34,14 @@
     "price": 61.455,
     "reason": "SOL: RSI=66.7 (zona alta ma non ancora ipercomprato >70), MACD hist=+0.1368 ↑crescente (momentum rialzista confermato), 1h=-0.36% (leggera correzione intraday dopo movimento positivo precedente). Segnale ACQUISTO MEDIO: momentum rialzista sostenuto su timeframe 4h/1h con RSI ancora entro zona neutra-alta. Volume ×=0.87x. Profilo performante: SOL è layer 1 alternativo strategico con dinamica bullish. Dip-buying su correzione minore.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-03T20:01:22.092497+00:00",
+    "action": "buy",
+    "pair": "ETH-EUR",
+    "amount_eur": 20.0,
+    "price": 1452.195,
+    "reason": "ETH: RSI=65.2 (zona alta, non ancora overbought), MACD hist=+1.7496 ↑crescente (trend rialzista confermato), 1h=+0.14% (momentum positivo intraday). Segnale ACQUISTO MEDIO: conformità tra RSI elevato e MACD positivo crescente su 4h=-2.96% (correzione contenuta). Large cap strategico per profilo performante. Volume ×=0.70x (contenuto ma stabile). Accumulazione su pull-back.",
+    "dry_run": false
   }
 ]
