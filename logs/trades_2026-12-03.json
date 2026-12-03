@@ -7,5 +7,14 @@
     "price": 0.603,
     "reason": "DOT RSI=70.1 (IPERCOMPRATO) + 1h=-0.82% (pressione ribassista intraday) + 24h=-1.97% (trend negativo 24h nonostante 4h forte). Momentum MACD ancora positivo ma RSI segnala esaurimento. Realizzo profitti parziali su posizione ampia (93.73 unità) per proteggere gains e ridurre concentrazione.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-03T18:31:08.956664+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 23.0,
+    "price": 0.126,
+    "reason": "ADA mostra BEARISH_CROSS (MACD hist negativo decrescente), RSI=49.3 in zona neutra ma in calo, 4h=-3.49% e 24h=-6.77%. Momentum ribassista confermato. Riduco posizione per liberare liquidità e evitare ulteriori cali. Stop preventivo.",
+    "dry_run": false
   }
 ]
