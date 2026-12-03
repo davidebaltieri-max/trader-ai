@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-03T17:01:29.650238+00:00",
+    "action": "sell",
+    "pair": "DOT-EUR",
+    "amount_eur": 25.0,
+    "price": 0.603,
+    "reason": "DOT RSI=70.1 (IPERCOMPRATO) + 1h=-0.82% (pressione ribassista intraday) + 24h=-1.97% (trend negativo 24h nonostante 4h forte). Momentum MACD ancora positivo ma RSI segnala esaurimento. Realizzo profitti parziali su posizione ampia (93.73 unità) per proteggere gains e ridurre concentrazione.",
+    "dry_run": false
+  }
+]
