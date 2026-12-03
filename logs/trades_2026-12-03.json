@@ -43,5 +43,14 @@
     "price": 1452.195,
     "reason": "ETH: RSI=65.2 (zona alta, non ancora overbought), MACD hist=+1.7496 ↑crescente (trend rialzista confermato), 1h=+0.14% (momentum positivo intraday). Segnale ACQUISTO MEDIO: conformità tra RSI elevato e MACD positivo crescente su 4h=-2.96% (correzione contenuta). Large cap strategico per profilo performante. Volume ×=0.70x (contenuto ma stabile). Accumulazione su pull-back.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-03T20:31:10.269629+00:00",
+    "action": "buy",
+    "pair": "ADA-EUR",
+    "amount_eur": 25.0,
+    "price": 0.1277,
+    "reason": "SEGNALE FORTE: RSI=52.9 (zona neutra bassa) + MACD BULLISH_CROSS confermato + 1h=+0.78% + vol×=+0.61x. ADA mostra inversione rialzista dopo calo 24h=-5.97%. Cross bullish è segnale di momentum rialzista incipiente. Ottimo entry point per profilo performante su layer 1 alternativo.",
+    "dry_run": false
   }
 ]
