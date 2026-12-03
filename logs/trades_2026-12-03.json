@@ -52,5 +52,14 @@
     "price": 0.1277,
     "reason": "SEGNALE FORTE: RSI=52.9 (zona neutra bassa) + MACD BULLISH_CROSS confermato + 1h=+0.78% + vol×=+0.61x. ADA mostra inversione rialzista dopo calo 24h=-5.97%. Cross bullish è segnale di momentum rialzista incipiente. Ottimo entry point per profilo performante su layer 1 alternativo.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-03T20:31:12.006663+00:00",
+    "action": "buy",
+    "pair": "UNI-EUR",
+    "amount_eur": 18.0,
+    "price": 4.0785,
+    "reason": "SEGNALE MEDIO-FORTE: RSI=60.8 (zona neutra alta) + MACD hist=+0.0021 (crescente positivo) + 1h=-0.35% ma 4h=-4.12% crea opportunità dip-buying. UNI è infrastruttura DeFi core in portafoglio diversificato. Volume moderato. Entry su calo tattico, momentum positivo in formazione.",
+    "dry_run": false
   }
 ]
