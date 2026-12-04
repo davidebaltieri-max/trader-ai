@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-04T00:01:21.810516+00:00",
+    "action": "sell",
+    "pair": "DOT-EUR",
+    "amount_eur": 25.0,
+    "price": 0.5898,
+    "reason": "DOT mostra BEARISH_CROSS su MACD (hist=-0.0003 decrescente), RSI=47.0 in zona neutra ma trend ribassista confermato. Performance 24h=-3.29% e momentum negativo a breve termine. Realizzo profitti parziali per liberare slot e riallocare su opportunità più forti.",
+    "dry_run": false
+  }
+]
