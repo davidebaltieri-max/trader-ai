@@ -7,5 +7,14 @@
     "price": 0.5898,
     "reason": "DOT mostra BEARISH_CROSS su MACD (hist=-0.0003 decrescente), RSI=47.0 in zona neutra ma trend ribassista confermato. Performance 24h=-3.29% e momentum negativo a breve termine. Realizzo profitti parziali per liberare slot e riallocare su opportunità più forti.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-04T03:31:09.551674+00:00",
+    "action": "sell",
+    "pair": "DOT-EUR",
+    "amount_eur": 5.75,
+    "price": 0.583,
+    "reason": "VENDITA MODERATA tattica: RSI=46.0 (neutra), MACD hist=-0.0022 decrescente, 4h=-1.85% e 24h=-4.62% in calo prolungato. Volume medio (0.66x). Riduzione posizione per liberare capitale e ridurre esposizione su trend negativo a 24h.",
+    "dry_run": false
   }
 ]
