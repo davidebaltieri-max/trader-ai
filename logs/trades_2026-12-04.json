@@ -16,5 +16,14 @@
     "price": 0.583,
     "reason": "VENDITA MODERATA tattica: RSI=46.0 (neutra), MACD hist=-0.0022 decrescente, 4h=-1.85% e 24h=-4.62% in calo prolungato. Volume medio (0.66x). Riduzione posizione per liberare capitale e ridurre esposizione su trend negativo a 24h.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-04T10:31:13.733515+00:00",
+    "action": "sell",
+    "pair": "UNI-EUR",
+    "amount_eur": 17.43,
+    "price": 3.9776,
+    "reason": "VENDITA MEDIA confermata: RSI=30.1 (ipervenduto ma in trend discendente), MACD hist=-0.0160 decrescente, 4h=-2.06%, 24h=-5.71%. Momentum ribassista conclamato. Liquidare per liberare slot e redeploy su segnali bullish più forti (ETH, SOL, LINK).",
+    "dry_run": false
   }
 ]
