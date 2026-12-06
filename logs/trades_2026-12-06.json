@@ -34,5 +34,14 @@
     "price": 55.14,
     "reason": "SOL mostra +5.43% in 24h con volume elevato (vol×=1.21x). RSI=50.3 (neutro) ma in zona di accumulo. MACD hist negativo decrescente suggerisce fine fase ribassista. Momentum rialzista confermato dai gains multi-timeframe (1h +1.10%, 4h +1.43%). Perfetto per profilo PERFORMANTE su layer 1 alternativo in uptrend.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-06T10:01:24.286053+00:00",
+    "action": "buy",
+    "pair": "ADA-EUR",
+    "amount_eur": 18.0,
+    "price": 0.1145,
+    "reason": "ADA +2.61% in 24h con RSI=55.6 (neutro), MACD hist positivo crescente (+0.0001). Volume moderato (vol×=0.66x) su trend rialzista confermato (1h +0.69%, 4h +1.00%). Layer 1 alternativo con segnale ACQUISTO MEDIO. Diversificazione secondo profilo PERFORMANTE.",
+    "dry_run": false
   }
 ]
