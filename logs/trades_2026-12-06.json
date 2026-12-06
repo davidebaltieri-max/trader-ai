@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-06T04:31:07.983323+00:00",
+    "action": "sell",
+    "pair": "ETH-EUR",
+    "amount_eur": 17.75,
+    "price": 1295.06,
+    "reason": "VENDITA FORTE: RSI=70.8 (IPERCOMPRATO) + MACD hist crescente ma in zona ipercomprata + 1h=+0.56% indica momentum esterno. Realizzo profitti su posizione volatile prima di possibile correzione. ETH ha performato +4.99% in 4h, target raggiunto.",
+    "dry_run": false
+  }
+]
