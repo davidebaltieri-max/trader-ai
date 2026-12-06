@@ -16,5 +16,14 @@
     "price": 0.1127,
     "reason": "SEGNALE BEARISH CONFERMATO: RSI=48.3 (neutrale ma in calo) + MACD BEARISH_CROSS (hist=-0.0000 decrescente) + 1h=-0.17% 4h=-0.89%. Trend ribassista incipiente. Riduco posizione sovradimensionata (194.68 unità) prima di ulteriore erosione.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-06T09:31:23.936723+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 1.96,
+    "price": 0.1137,
+    "reason": "ADA: RSI=50.7 (zona neutra), MACD hist=-0.0000 con BEARISH_CROSS confermato, 1h=-0.05% 4h=-0.07%. Momentum ribassista in formazione. Riduco posizione oversize (17.26 unità) per liberare liquidità e realizzare parziale uscita su segnale negativo.",
+    "dry_run": false
   }
 ]
