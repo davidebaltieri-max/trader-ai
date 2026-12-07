@@ -16,5 +16,14 @@
     "price": 0.1207,
     "reason": "ADA ha raggiunto RSI=65.4 (zona ipercomprata). MACD hist positivo ma trend a 1h/-0.17% mostra debolezza. Realizza profitti su posizione in rialzo (24h=+5.07%). Libera slot per rotazione verso settori con momentum più forte.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-07T11:31:10.076740+00:00",
+    "action": "buy",
+    "pair": "XRP-EUR",
+    "amount_eur": 25.0,
+    "price": 0.7398,
+    "reason": "SEGNALE ACQUISTO MEDIO-FORTE: RSI=67.3 (zona alta ma non ancora ipercomprato >70), MACD hist=+0.0003 ↑crescente (unica crypto con momentum positivo confermato), 4h=+1.39% (rialzo sostenuto), 24h=+6.71% (trend rialzista marcato), vol×=+0.87x (volume in aumento). XRP mostra rottura positiva rispetto al resto del mercato. Diversificazione su altcoin con momentum confermato. Rischio moderato, potenziale di continuazione rialzista.",
+    "dry_run": false
   }
 ]
