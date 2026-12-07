@@ -7,5 +7,14 @@
     "price": 0.1197,
     "reason": "BEARISH_CROSS confermato (MACD hist=-0.0000, decrescente) + RSI=55.1 + 1h=-1.55% (momentum ribassista). Volume×=+1.47x ma direzionato al ribasso. Proteggi profitti (+5.57% 24h), riduci exposure su posizione sovradimensionata (156.43 unità). Stop loss preventivo.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-07T11:01:24.973095+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 0.74,
+    "price": 0.1207,
+    "reason": "ADA ha raggiunto RSI=65.4 (zona ipercomprata). MACD hist positivo ma trend a 1h/-0.17% mostra debolezza. Realizza profitti su posizione in rialzo (24h=+5.07%). Libera slot per rotazione verso settori con momentum più forte.",
+    "dry_run": false
   }
 ]
