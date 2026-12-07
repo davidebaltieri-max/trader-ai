@@ -25,5 +25,14 @@
     "price": 0.7398,
     "reason": "SEGNALE ACQUISTO MEDIO-FORTE: RSI=67.3 (zona alta ma non ancora ipercomprato >70), MACD hist=+0.0003 ↑crescente (unica crypto con momentum positivo confermato), 4h=+1.39% (rialzo sostenuto), 24h=+6.71% (trend rialzista marcato), vol×=+0.87x (volume in aumento). XRP mostra rottura positiva rispetto al resto del mercato. Diversificazione su altcoin con momentum confermato. Rischio moderato, potenziale di continuazione rialzista.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-07T11:31:12.125905+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 12.0,
+    "price": 57.04,
+    "reason": "SEGNALE ACQUISTO MODERATO: RSI=48.9 (zona neutra inferiore), MACD hist=-0.0456 (negativo ma decrescente, possibile stabilizzazione), 1h=-0.44% (micro-calo), 24h=+2.46% (supporto rialzista a medio termine), vol×=+0.69x. Dip-buying su calo intraday con protezione di stop. SOL rimane posizione chiave nel portafoglio (già 2.24 unità). Accumulo tattico su pullback.",
+    "dry_run": false
   }
 ]
