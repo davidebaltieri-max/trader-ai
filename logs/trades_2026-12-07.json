@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-07T06:01:18.945623+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 18.0,
+    "price": 0.1197,
+    "reason": "BEARISH_CROSS confermato (MACD hist=-0.0000, decrescente) + RSI=55.1 + 1h=-1.55% (momentum ribassista). Volume×=+1.47x ma direzionato al ribasso. Proteggi profitti (+5.57% 24h), riduci exposure su posizione sovradimensionata (156.43 unità). Stop loss preventivo.",
+    "dry_run": false
+  }
+]
