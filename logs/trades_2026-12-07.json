@@ -34,5 +34,14 @@
     "price": 57.04,
     "reason": "SEGNALE ACQUISTO MODERATO: RSI=48.9 (zona neutra inferiore), MACD hist=-0.0456 (negativo ma decrescente, possibile stabilizzazione), 1h=-0.44% (micro-calo), 24h=+2.46% (supporto rialzista a medio termine), vol×=+0.69x. Dip-buying su calo intraday con protezione di stop. SOL rimane posizione chiave nel portafoglio (già 2.24 unità). Accumulo tattico su pullback.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-07T12:01:26.515768+00:00",
+    "action": "buy",
+    "pair": "ADA-EUR",
+    "amount_eur": 25.0,
+    "price": 0.1206,
+    "reason": "ADA mostra momentum rialzista: RSI=51.6 (zona neutra-bullish), 24h=+4.45% forte, vol×=+0.96x in aumento, MACD hist negativo ma in decelerazione. Segnale ACQUISTO MEDIO confermato da performance 24h e volume in crescita. Diversificazione su layer 1 alternativo con potenziale di rimbalzo.",
+    "dry_run": false
   }
 ]
