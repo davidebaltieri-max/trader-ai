@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-08T21:01:21.112796+00:00",
+    "action": "sell",
+    "pair": "XRP-EUR",
+    "amount_eur": 15.0,
+    "price": 0.7264,
+    "reason": "XRP in trend negativo: RSI=37.6 (zona neutra bassa), MACD hist negativo e decrescente, performance negativa su tutti i timeframe (1h=-0.42%, 4h=-0.22%, 24h=-0.32%). Nessun segnale rialzista confermato. Rotazione settoriale verso asset con momentum positivo (BTC, ETH, SOL) consigliata.",
+    "dry_run": false
+  }
+]
