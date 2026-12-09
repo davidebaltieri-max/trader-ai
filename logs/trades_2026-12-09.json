@@ -7,5 +7,14 @@
     "price": 6.6845,
     "reason": "VENDITA MEDIA confermata: RSI=40.9 (zona neutrale bassa) + MACD hist=-0.0052 (decrescente ribassista) + 4h=-1.14% + 24h=-2.50% (trend negativo confermato). Volume spike a 2.37x indica vendite aggressive. LINK è in fase di debolezza relativa con momento negativo sostenuto.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-09T00:01:26.226241+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 24.0,
+    "price": 0.1175,
+    "reason": "VENDITA MEDIA: RSI=44.4 (neutrale basso) + MACD hist=-0.0002 (decrescente) + 4h=-1.24% + 24h=-1.31%. ADA mostra debolezza con volat=+0.41%, nessun momentum rialzista. Realizzo parzialmente per realloc su segnali più forti.",
+    "dry_run": false
   }
 ]
