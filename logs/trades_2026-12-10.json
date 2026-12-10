@@ -16,5 +16,14 @@
     "price": 43882.415,
     "reason": "SEGNALE FORTE: RSI=18.5 (IPERVENDUTO) + MACD hist negativo decrescente ma volume×=+1.61x (aumento domanda) + 1h=-1.36% con volatilità controllata (+0.41%). Rimbalzo tipico da ipervenduto su timeframe breve. BTC è fondamentale per diversificazione e momentum rialzista probabile. Performance profilo richiede esposizione ai large cap in dip.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-10T09:01:22.681463+00:00",
+    "action": "buy",
+    "pair": "ETH-EUR",
+    "amount_eur": 20.0,
+    "price": 1339.95,
+    "reason": "SEGNALE FORTE: RSI=28.1 (IPERVENDUTO) + volume×=+1.81x (maggiore di BTC, domanda solida) + 24h=+1.10% (resilienza positiva). MACD hist negativo ma in contesto di pullback su timeframe breve. Sottopeso in portafoglio (0.00000043 ETH), necessario aumentare core position su large cap in ipervenduto.",
+    "dry_run": false
   }
 ]
