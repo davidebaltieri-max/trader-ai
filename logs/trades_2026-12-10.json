@@ -7,5 +7,14 @@
     "price": 0.1201,
     "reason": "RSI=69.8 (prossimo a ipercomprato 70) + 24h=+1.40% con vol decrescente. Take profit su momentum moderato prima della correzione.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-10T09:01:20.976372+00:00",
+    "action": "buy",
+    "pair": "BTC-EUR",
+    "amount_eur": 25.0,
+    "price": 43882.415,
+    "reason": "SEGNALE FORTE: RSI=18.5 (IPERVENDUTO) + MACD hist negativo decrescente ma volume×=+1.61x (aumento domanda) + 1h=-1.36% con volatilità controllata (+0.41%). Rimbalzo tipico da ipervenduto su timeframe breve. BTC è fondamentale per diversificazione e momentum rialzista probabile. Performance profilo richiede esposizione ai large cap in dip.",
+    "dry_run": false
   }
 ]
