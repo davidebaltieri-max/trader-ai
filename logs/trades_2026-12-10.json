@@ -25,5 +25,14 @@
     "price": 1339.95,
     "reason": "SEGNALE FORTE: RSI=28.1 (IPERVENDUTO) + volume×=+1.81x (maggiore di BTC, domanda solida) + 24h=+1.10% (resilienza positiva). MACD hist negativo ma in contesto di pullback su timeframe breve. Sottopeso in portafoglio (0.00000043 ETH), necessario aumentare core position su large cap in ipervenduto.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-10T09:01:24.125129+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 15.0,
+    "price": 54.97,
+    "reason": "SEGNALE MEDIO-FORTE: RSI=22.0 (IPERVENDUTO) + 4h=+0.14% (DOT momentum positivo, SOL correlato a L1 alt) + volume×=+1.23x + volatilità moderata (+0.34%). SOL è layer 1 alternativo strategico nel profilo performante. Dip-buying su ipervenduto con conferma di tenuta di prezzo. Posizione attuale (2.45 SOL) va consolidata.",
+    "dry_run": false
   }
 ]
