@@ -7,5 +7,14 @@
     "price": 0.7276,
     "reason": "XRP in IPERCOMPRATO (RSI=73.1>70). MACD hist positivo ma trend decrescente complessivo su 4h. Realizza profitti su posizione in overbought prima di possibile correzione. Vendi ~1.24 unità a €0.7276",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-12T14:01:20.340772+00:00",
+    "action": "sell",
+    "pair": "BTC-EUR",
+    "amount_eur": 25.0,
+    "price": 44497.17,
+    "reason": "BTC RSI=71.7 🔴IPERCOMPRATO (zona critica). MACD bullish cross ma candela de-energizzazione vicina. +3.29% 24h e +0.48% 4h già significativi. Volume spike 2.46x su candela finale del ciclo rialzista = possibile uscita di grossi operatori. Stop profit prima della correzione ritardata.",
+    "dry_run": false
   }
 ]
