@@ -7,5 +7,14 @@
     "price": 56.31,
     "reason": "RSI=83.5 IPERCOMPRATO + MACD BEARISH_CROSS confermato + 1h=-0.07% negativa. Segnale VENDITA FORTE. SOL ha performato bene (+8.71% 24h) ed è al picco tecnico. Realizziamo profitti prima della correzione attesa.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-19T08:31:15.863818+00:00",
+    "action": "sell",
+    "pair": "SOL-EUR",
+    "amount_eur": 25.0,
+    "price": 56.555,
+    "reason": "RSI=75.0 IPERCOMPRATO + MACD hist decrescente (-0.0325). Segnale di vendita media confermato. SOL ha performato +9.53% in 24h, momentum ribassista incipiente. Realizza profitti su posizione forte.",
+    "dry_run": false
   }
 ]
