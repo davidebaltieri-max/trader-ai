@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-23T01:31:21.729048+00:00",
+    "action": "sell",
+    "pair": "BTC-EUR",
+    "amount_eur": 0.21,
+    "price": 44241.98,
+    "reason": "BTC RSI=71.6 (IPERCOMPRATO) + MACD BEARISH_CROSS (hist=-2.9326 ↓ decrescente) + 4h=-1.39%. Segnale di VENDITA MEDIA confermato. Exit su posizione nanometrica prima di possibile correzione.",
+    "dry_run": false
+  }
+]
