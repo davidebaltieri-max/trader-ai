@@ -25,5 +25,14 @@
     "price": 55.01,
     "reason": "RSI=59.8 (quasi zona neutra) + pullback moderato (4h=-4.06%) dopo +1.87% 24h. Dip-buying tattico su layer 1 forte. MACD hist=-0.1561 decrescente ma non cross negativo. Operazione piccola su opportunità di accumulo su cali moderati.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-23T19:01:39.764083+00:00",
+    "action": "sell",
+    "pair": "UNI-EUR",
+    "amount_eur": 25.0,
+    "price": 4.1439,
+    "reason": "VENDITA FORTE: RSI=75.5 (🔴IPERCOMPRATO) + MACD hist crescente ma in zona di estremo + 1h=+1.70% (momentum esaurito su timeframe breve) + vol×=+3.40x (volume anomalo, spesso precede correzione). UNI è in zona di presa di profitto dopo rally +4.32% in 4h. Riduco posizione per bloccare guadagni e liberare capitale.",
+    "dry_run": false
   }
 ]
