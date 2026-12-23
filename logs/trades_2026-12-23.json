@@ -16,5 +16,14 @@
     "price": 3.9992,
     "reason": "MACD BULLISH_CROSS (hist=+0.0063 crescente) + RSI=54.1 in zona neutra + vol×=4.06x (volume spike forte) + 4h=+0.15% inversione. Segnale ACQUISTO MEDIO confermato su infrastruttura DeFi con breakout volume. Max operazione data forza del segnale e disponibilità di slot.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-23T02:01:38.579372+00:00",
+    "action": "buy",
+    "pair": "SOL-EUR",
+    "amount_eur": 12.0,
+    "price": 55.01,
+    "reason": "RSI=59.8 (quasi zona neutra) + pullback moderato (4h=-4.06%) dopo +1.87% 24h. Dip-buying tattico su layer 1 forte. MACD hist=-0.1561 decrescente ma non cross negativo. Operazione piccola su opportunità di accumulo su cali moderati.",
+    "dry_run": false
   }
 ]
