@@ -7,5 +7,14 @@
     "price": 44241.98,
     "reason": "BTC RSI=71.6 (IPERCOMPRATO) + MACD BEARISH_CROSS (hist=-2.9326 ↓ decrescente) + 4h=-1.39%. Segnale di VENDITA MEDIA confermato. Exit su posizione nanometrica prima di possibile correzione.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-23T02:01:37.114662+00:00",
+    "action": "buy",
+    "pair": "UNI-EUR",
+    "amount_eur": 25.0,
+    "price": 3.9992,
+    "reason": "MACD BULLISH_CROSS (hist=+0.0063 crescente) + RSI=54.1 in zona neutra + vol×=4.06x (volume spike forte) + 4h=+0.15% inversione. Segnale ACQUISTO MEDIO confermato su infrastruttura DeFi con breakout volume. Max operazione data forza del segnale e disponibilità di slot.",
+    "dry_run": false
   }
 ]
