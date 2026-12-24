@@ -34,5 +34,14 @@
     "price": 1430.205,
     "reason": "ETH large cap con segnali bullish confermati: RSI=59.9, MACD hist=+0.1804 crescente, 24h=+0.34%, volume in aumento (0.51x). Posizionamento defensivo su asset core con momentum rialzista. Preparazione per possibile breakout BTC.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T04:31:22.281820+00:00",
+    "action": "sell",
+    "pair": "ATOM-EUR",
+    "amount_eur": 20.0,
+    "price": 0.8774,
+    "reason": "RSI=32.4 (prossimo a ipervenduto ma ancora in zona neutra-bassa) + MACD hist negativo e decrescente (trend ribassista in corso) + performance -4.09% in 24h. Taglio perdite moderatamente prima di potenziale ulteriore correzione. Trend contrario al resto del portafoglio.",
+    "dry_run": false
   }
 ]
