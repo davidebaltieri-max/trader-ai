@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-24T03:31:34.023813+00:00",
+    "action": "sell",
+    "pair": "UNI-EUR",
+    "amount_eur": 0.73,
+    "price": 4.1054,
+    "reason": "VENDITA FORTE: RSI=72.5 (IPERCOMPRATO) + MACD hist positivo ma in zona di eccesso + 1h=+0.65% (picco locale). Volatilità alta (+1.03%) suggerisce correzione imminente. Take profit anticipato su posizione overextended.",
+    "dry_run": false
+  }
+]
