@@ -25,5 +25,14 @@
     "price": 0.1193,
     "reason": "ADA momentum positivo: 1h=+0.00% stabile, 24h=+0.81%, RSI=60.4 (prossimo a overbought), MACD hist positivo crescente, volume alto (0.92x). Layer 1 alternativo in trend rialzista. Acquisto medio-aggressivo per cavalcare momentum.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T04:01:31.418993+00:00",
+    "action": "buy",
+    "pair": "ETH-EUR",
+    "amount_eur": 30.0,
+    "price": 1430.205,
+    "reason": "ETH large cap con segnali bullish confermati: RSI=59.9, MACD hist=+0.1804 crescente, 24h=+0.34%, volume in aumento (0.51x). Posizionamento defensivo su asset core con momentum rialzista. Preparazione per possibile breakout BTC.",
+    "dry_run": false
   }
 ]
