@@ -79,5 +79,14 @@
     "price": 5.507,
     "reason": "AVAX mostra momentum rialzista forte: 24h=+3.44% (miglior performance), RSI=63.1 (zona neutra-rialzista), MACD hist negativo ma trend 1h/4h positivi (+0.64%/+0.42%). Volume basso (0.23x) consente entry pulito. Settore layer 1 in rotazione positiva. Dip-buying strategico su volatilità elevata (+0.35%). Segnale ACQUISTO MEDIO confermato.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T06:31:29.308838+00:00",
+    "action": "buy",
+    "pair": "UNI-EUR",
+    "amount_eur": 18.0,
+    "price": 4.1543,
+    "reason": "UNI settore DeFi in momentum forte: +4.61% 24h (best performer infrastruttura), RSI=60.1 (neutrale crescente), MACD hist=+0.0072 (crescente rialzista), 4h=+1.88%, volume basso (0.12x) = entry opportuno. Performance leader della categoria, posizione non in portafoglio (slot disponibile). Segnale ACQUISTO MEDIO con rotazione settoriale favorevole.",
+    "dry_run": false
   }
 ]
