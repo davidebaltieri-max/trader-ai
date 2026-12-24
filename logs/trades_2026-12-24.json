@@ -70,5 +70,14 @@
     "price": 7.2534,
     "reason": "SEGNALE FORTE CONFERMATO: RSI=60.9 (zona neutra-bullish), MACD hist=+0.0027 (crescente, momentum rialzista), 1h=+0.51% 4h=+0.45% (trend positivo multi-timeframe), volume×=+6.99x (SPIKE VOLUME ECCEZIONALE - segnale di accumulazione istituzionale). LINK è il play core su infrastruttura DeFi con volume anomalo. Opportunità di dip-buying su momentum confermato. Importo €25 per sfruttare il movimento intra-day.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T06:31:27.280344+00:00",
+    "action": "buy",
+    "pair": "AVAX-EUR",
+    "amount_eur": 25.0,
+    "price": 5.507,
+    "reason": "AVAX mostra momentum rialzista forte: 24h=+3.44% (miglior performance), RSI=63.1 (zona neutra-rialzista), MACD hist negativo ma trend 1h/4h positivi (+0.64%/+0.42%). Volume basso (0.23x) consente entry pulito. Settore layer 1 in rotazione positiva. Dip-buying strategico su volatilità elevata (+0.35%). Segnale ACQUISTO MEDIO confermato.",
+    "dry_run": false
   }
 ]
