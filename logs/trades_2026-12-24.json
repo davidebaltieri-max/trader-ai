@@ -52,5 +52,14 @@
     "price": 1443.5,
     "reason": "RSI=74.4 🔴IPERCOMPRATO + MACD hist positivo ma divergenza di debolezza (1h=+0.75% decelerazione). Profitto su rally. ETH ha +1.38% 24h e mostra segnali di saturazione. Ridimensiona posizione large-cap in ipercomprato.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T05:31:21.130460+00:00",
+    "action": "sell",
+    "pair": "ATOM-EUR",
+    "amount_eur": 4.96,
+    "price": 0.8841,
+    "reason": "RSI=38.0 (zona neutra-bassa) + MACD hist DECRESCENTE (-0.0004) + 24h=-3.76% ribassista. Stop loss conservativo su momentum negativo confermato. Riduce l'esposizione a trend ribassista ATOM per gestire il portafoglio.",
+    "dry_run": false
   }
 ]
