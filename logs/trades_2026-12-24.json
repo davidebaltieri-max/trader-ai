@@ -16,5 +16,14 @@
     "price": 0.8754,
     "reason": "ATOM ipervenduto (RSI=29.3), MACD hist negativo decrescente ma volume moderato (0.52x). Segnale di rimbalzo forte su calo 24h=-2.72%. Acquisto aggressivo a prezzi di sconto per profittare della correzione. Posizione strategica per momentum ribassista che si esaurisce.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-24T04:01:29.773439+00:00",
+    "action": "buy",
+    "pair": "ADA-EUR",
+    "amount_eur": 20.0,
+    "price": 0.1193,
+    "reason": "ADA momentum positivo: 1h=+0.00% stabile, 24h=+0.81%, RSI=60.4 (prossimo a overbought), MACD hist positivo crescente, volume alto (0.92x). Layer 1 alternativo in trend rialzista. Acquisto medio-aggressivo per cavalcare momentum.",
+    "dry_run": false
   }
 ]
