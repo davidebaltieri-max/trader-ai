@@ -7,5 +7,14 @@
     "price": 1473.025,
     "reason": "RSI=70.6 IPERCOMPRATO + 1h=+0.23% (momentum debole) + correzione prevedibile. Vendo parzialmente per liberare slot e realizzare profitti su posizione sovraestesa.",
     "dry_run": false
+  },
+  {
+    "ts": "2026-12-26T13:01:30.142306+00:00",
+    "action": "sell",
+    "pair": "ADA-EUR",
+    "amount_eur": 19.79,
+    "price": 0.1187,
+    "reason": "RSI=29.5 IPERVENDUTO ma MACD hist=0.0 (segnale non confermato). Posizione più grande del portafoglio (166.80 unità). Riduco exposizione prima del rimbalzo per gestire il rischio e liberare slot.",
+    "dry_run": false
   }
 ]
