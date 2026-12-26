@@ -1,0 +1,11 @@
+[
+  {
+    "ts": "2026-12-26T13:01:28.521917+00:00",
+    "action": "sell",
+    "pair": "ETH-EUR",
+    "amount_eur": 25.0,
+    "price": 1473.025,
+    "reason": "RSI=70.6 IPERCOMPRATO + 1h=+0.23% (momentum debole) + correzione prevedibile. Vendo parzialmente per liberare slot e realizzare profitti su posizione sovraestesa.",
+    "dry_run": false
+  }
+]
